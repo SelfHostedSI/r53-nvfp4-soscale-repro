@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use these numbers or scripts, please cite this repository and the original method papers (see NOTICE)."
+type: software
+title: "R53 NVFP4 attribution on Qwen3.5-9B: reproduction pack"
+abstract: "Aggregate KL evidence, paired crossed bootstrap and exact McNemar-Holm checks for an NVFP4 scale-choice attribution study on Qwen3.5-9B. A local SoScale reimplementation with GPTQ reaches a worst-domain KL ratio of 0.4265 (-57.35 % vs absmax). Fixed activation grids with GPTQ are indistinguishable from each other. No weights or corpus text are included."
+authors:
+  - name: "SelfHostedSI"
+repository-code: "https://github.com/SelfHostedSI/r53-nvfp4-soscale-repro"
+license: Apache-2.0
+version: "0.1.0-staging"
+date-released: "2026-12-12"
+keywords:
+  - NVFP4
+  - quantization
+  - GPTQ
+  - reproducibility
+  - KL divergence
+references:
+  - type: article
+    title: "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers"
+    authors:
+      - family-names: Frantar
+        given-names: Elias
+    conference:
+      name: "International Conference on Learning Representations (ICLR)"
+    year: 2023
+  - type: article
+    title: "Four Over Six: More Accurate NVFP4 Quantization with Adaptive Block Scaling"
+    authors:
+      - family-names: Cook
+        given-names: Jack
+    identifiers:
+      - type: other
+        value: "arXiv:2512.02010"
+    year: 2025
+  - type: article
+    title: "SoScale: Second-Order Scale Search for FP4 Quantization"
+    authors:
+      - family-names: Zhao
+    identifiers:
+      - type: other
+        value: "arXiv:2611.16426"
+    year: 2026

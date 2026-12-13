@@ -1,0 +1,40 @@
+r53-nvfp4-soscale-repro
+Copyright the r53-nvfp4-soscale-repro contributors.
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The repository contains code, documentation and aggregate numbers only: KL values per
+evaluation window, pass counts, discordant-pair counts and SHA-256 digests. It
+contains NO model weights, NO packed checkpoints, NO prompts or completions and NO
+text from any dataset or corpus. The third-party works below were used to produce
+the numbers. They are not redistributed here, and their own licenses apply to them.
+
+Third-party models and datasets used in the measurements
+---------------------------------------------------------
+
+| Work                    | Role in this project                  | License (as stated by upstream)          | Redistributed here |
+|-------------------------|---------------------------------------|------------------------------------------|--------------------|
+| Qwen3.5-9B (Qwen)       | R53 model, MLX                        | Apache-2.0                               | No |
+| Qwen3-8B (Qwen)         | CUDA L4 cross-check                   | Apache-2.0                               | No |
+| Mistral-7B-v0.3         | CUDA L4 cross-check                   | Apache-2.0                               | No |
+| Llama-3.1-8B-Instruct   | CUDA L4 cross-check                   | Llama 3.1 Community License              | No |
+| HumanEval (164 tasks)   | Downstream code evaluation            | MIT                                      | No (counts only) |
+| GSM8K                   | Downstream math evaluation (pending)  | MIT                                      | No |
+| C4 (allenai/c4)         | Calibration and KL evaluation domain  | ODC-BY 1.0 (plus Common Crawl terms of use) | No |
+| WikiText-2              | Calibration and KL evaluation domain  | CC BY-SA 3.0 (and GFDL)                  | No |
+| Python code instruction set (code domain) | Calibration and KL evaluation domain | See the upstream dataset card | No |
+
+Licenses are listed as published by the upstream projects when this repository
+was written. Check the upstream cards before you use those works. Use of the
+Llama model is subject to its acceptable use policy.
+
+Referenced methods (cited, not copied)
+--------------------------------------
+- GPTQ: Frantar et al., ICLR 2023.
+- Four Over Six: Cook et al., arXiv:2512.02010.
+- SoScale: Zhao et al., "SoScale: Second-Order Scale Search for FP4 Quantization", arXiv:2611.16426 (Nov 12, 2026). B5_soscale_d05 is an independent local reimplementation.
+- ModelOpt-style local-Hessian scale grid: an independent local reimplementation.
+
+Optional software
+-----------------
+- NumPy (BSD-3-Clause) for the exact bootstrap replay. It is not bundled.
